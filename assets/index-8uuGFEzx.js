@@ -185,7 +185,7 @@
 
   <dialog id="delete-dialog" class="confirm-dialog" aria-labelledby="delete-question" aria-describedby="delete-note">
     <h2 id="delete-question"></h2>
-    <p id="delete-note">This can't be undone.</p>
+    <p id="delete-note">You can undo this for ${Te/1e3} seconds after deleting.</p>
     <div class="form-buttons">
       <button id="confirm-delete" type="button" class="danger">Delete</button>
       <button id="cancel-delete" type="button" class="secondary" autofocus>Cancel</button>
